@@ -1,0 +1,64 @@
+Fonction pour le code python:
+getVariable(nomvariable,nomfichier (optional) )
+Action("BUY" or "SELL","X%" or "X$" (optional) , "filename.csv" (optional) )
+getPrevious(X,"Variable","Filename" (optional) )
+setStopLoss(price, qty, id) / setTakeProfit(price, qty, id) with qty a string like "X%" or "X$" (only modify EXISTING order)
+setStopLoss(price, qty) / setTakeProfit(price, qty)
+getVolatility(lookback, variable_name)
+getCrossOver(var1, var2) / getCrossUnder(var1, var2)
+getAverage(lookback, variable_name)
+getPortfolioValue() / getCash() / getHoldings()
+getStopLossList() / getTakeProfitList()
+cancelStopLoss(id) / cancelTakeProfit(id)
+getEntryPrice()
+setTrailingStop(distance, qty, id (optional))
+setCommission(value, type="$") or type = %
+setSlippage(value) with 1 = 100%
+
+
+for i, order in enumerate(getTakeProfitList()):
+        print(f"Order {i}: {order}")
+
+for i, order in enumerate(getActions()):
+        print(f"Order {i}: {order}")
+
+
+
+# Buy if price drops to 95 or lower
+setLimitOrder("BUY", 95)
+
+# Sell 50% of holdings if price rises to 150 or higher
+setLimitOrder("SELL", 150, "50%")
+
+# Open a Short if price rises to 200 (Resistance)
+setLimitOrder("SHORT", 200)
+
+# Cover (Take Profit on Short) if price falls to 80
+setLimitOrder("COVER", 80)
+
+# Cover (Close) the entire short position
+Action("COVER")
+
+# Cover only half of the position
+Action("COVER", "50%")
+
+
+# Short using 100% of available cash as collateral (Default)
+Action("SHORT")
+
+# Short using only 50% of your cash
+Action("SHORT", "50%")
+
+# Short a specific value (e.g., $500 worth)
+Action("SHORT", "500$")
+
+
+# Cancel ALL pending Limit, Stop, and Take Profit orders for this file
+cancelAllOrders()
+
+# Get a list of current pending orders
+orders = getPendingOrders()
+# Example output: [{'action': 'BUY', 'price': 95.0, 'qty': '100%'}, ...]
+
+
+

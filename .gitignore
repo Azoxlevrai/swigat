@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Compiled C++ engine
+backend/simulation_engine.exe
+*.exe
+*.obj
+*.o
+
+# MSYS2 toolchain (very large, should be installed separately)
+backend/Compiler/
+
+# Project data (personal files, too large for git)
+my_data/
+my_simulations/
+simulation_results.rsist
+*.rsist
+*.xlsx
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

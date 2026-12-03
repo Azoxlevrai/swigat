@@ -1,0 +1,137 @@
+Installation: Faut il un compileur python?: NON
+Faut il installer les librairies pour l'utilisateur?(surement): NON
+Comment faire un installeur?
+Installeur vraiment nécessaire?
+
+
+Simulation:
+ajouté les nouveau block (pour les fichier genre apple.csv)
+changez les données sauvegardé
+clic droit abre fichier
+C++ sim
+
+AUTRE TAB:
+addapdté a la nouvelle sim
+
+
+
+software name: Swigat (maybe)
+
+
+
+---------------------------More info for later---------------------------
+
+indicators ammount:
+Raw count (including overlaps/aliases): ≈ ~130
+Unique logical indicators (deduplicated): ≈ 125
+
+
+“Lightweight and fast — no cloud required”
+
+“Data never leaves your premises — 100% privacy”
+
+“Runs on standard hardware — no servers or clusters needed”
+
+“Developer-friendly and scriptable”
+
+“Institutional-grade backtesting without infrastructure costs”
+
+
+
+
+
+### 1. Download (The "Data Lab")
+*Goal: Avoid expensive redistribution licenses and allow "Alternative Data."*
+
+* **BYOD (Bring Your Own Data):** Users can drag and drop *any* CSV file (Stocks, Crypto, Weather, Google Trends).
+* **API Bridge (BYOK - Bring Your Own Key):** A settings menu where users enter their own free keys for FMP, Tiingo, or AlphaVantage to fetch data locally.
+* **The "Data Wizard":** An intelligent popup that asks the user to map their CSV columns (e.g., *"I see a column named 'Last'. Is this the 'Closing Price'?"*).
+* **Offline Mode:** Once downloaded, data is stored locally. Perfect for classrooms with bad Wi-Fi (Teacher shares data via USB).
+* **Data Standardization:** Automatically converts different date formats and timeframe intervals into a format the engine can read line-by-line.
+
+### 2. Analyze (The "Visual Workstation")
+*Goal: Move beyond simple price lines to show relationships and fundamentals.*
+
+* **Fundamental Overlays:** Ability to plot non-price data (e.g., Net Income bars, P/E Ratio lines) directly behind the stock price chart.
+* **Regime Coloring:** Changes the background color of the chart based on logic (e.g., Green background when Price > 200 SMA, Red when below).
+* **Correlation Heatmaps:** A grid view showing how much different loaded CSV files move together (e.g., Bitcoin vs. Gold).
+* **Multi-Asset Comparison:** Ability to overlay two different CSV files on one chart (normalized to %) to see relative performance.
+
+### 3. Simulation (The "Strategy Engine")
+*Goal: Accessible logic with professional safety rails.*
+
+**A. The Interface**
+* **Split View (Glass Box):** Block Editor on the Left, Real-time Python Code Generation on the Right (Read-only mode for learning).
+* **Two-Stage Logic:**
+    * **"On Start" Section:** For defining fixed variables (Stop Loss %, Risk Amount) and initializing counters.
+    * **"On Tick" Section:** The loop that runs for every line of the CSV.
+
+**B. The Logic Blocks**
+* **Priority System:** An input field on blocks (1-100) to decide which signal wins if multiple trigger at once.
+* **Voting Mechanism (Net Score):** Logic that sums up Buy (+1) and Sell (-1) signals; trades only if the score crosses a threshold.
+* **Guard/Filter Blocks:** "Skip" logic (e.g., *If Volume < 1M, Skip/Return*) to optimize speed and avoid bad data.
+* **Time/Frequency Blocks:** Logic to limit trading frequency (e.g., *"Wait 3 candles before trading again"* or *"Max 1 trade per day"*).
+
+**C. Memory & Position Management**
+* **Position Object:** Automatically tracks Entry Price, Quantity, and Unrealized PnL for every file.
+* **Average Price Logic:** Automatically recalculates the entry price if the user buys multiple times (Dollar Cost Averaging).
+* **Smart Exits:** Blocks for "Trailing Stop," "Break Even," and "Percentage Target" that rely on the memory of the Entry Price.
+
+**D. Safety & Risk Management**
+* **Global Circuit Breaker:** A `Max_Global_Orders` variable to prevent a bug from draining the simulated cash.
+* **Portfolio Manager:** Allocation logic to ensure the first CSV file doesn't use 100% of the cash (e.g., *Max 5% Cash per File*).
+* **Kill Switch:** A master button to instantly disable all trading logic.
+
+### 4. Export (The "Smart Report")
+*Goal: Allow the analysis to continue outside the software.*
+
+* **Smart Excel Export:** Generates an `.xlsx` file where cells contain **Formulas** (`=SUM()`, `=AVERAGE()`) rather than just static numbers, allowing users to play with the data in Excel.
+* **Trade Log CSV:** A detailed list of every transaction (Entry Time, Exit Time, Profit, Fees Paid).
+* **Performance Report:** A summary PDF/Page showing Sharpe Ratio, Max Drawdown, and Win Rate.
+
+
+
+[Image of data visualization dashboard with charts and graphs]
+
+
+
+
+
+
+
+For Api:
+Alpha Vantage
+
+IEX Cloud
+
+Tiingo
+
+Polygon
+
+Finnhub
+
+Bloomberg / Refinitiv (enterprise)
+
+
+
+
+Développement, production, distribution et recherche de solutions technologiques, notamment dans les domaines du logiciel, des systèmes numériques et des services informatiques, ainsi que toute activité connexe ou complémentaire.
+
+
+
+
+
+
+Look-ahead bias
+
+Survivorship bias
+
+Transaction costs
+
+Slippage
+
+Risk-adjusted return (Sharpe, Sortino)
+
+Drawdowns
+
+Overfitting

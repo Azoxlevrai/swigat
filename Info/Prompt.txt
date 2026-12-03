@@ -1,0 +1,38 @@
+we want to modify how our file tree work a little bit. inside a new file called FileTree.py(inside ui folder) we want to create function for the file tree.
+
+For now we want to be able to right click on the files and folder (only on file and folders)
+
+and have a menu appear ( a right click menu) with some options such as
+
+For Files:
+
+Run simulation with this file
+
+Cut(if we cut a file it should momentarly disapear, if the file is not Moved then restore it)
+
+Copy(note if when we paste a file we should have a perfect copy)
+
+Open with(then ask an app to open that file with)
+
+rename (to rename the file)
+
+delete(move the file to the bin)
+
+
+For folders:
+
+New File (to create a new file inside the folder)
+
+New Folder(to create a new folder inside the folder)
+
+Open in file explorere(open the file explorer at the folder)
+
+Cut(same as file)
+
+Copy(same as file)
+
+Paste(paste a file or a folder inside that folder)
+
+Rename
+
+Delete
